@@ -1,0 +1,194 @@
+*{margin:0;
+     padding:0;
+     box-sizing:border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 20px;
+    color: black;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #0077ff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.logo{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover{
+    color: #ffdd57;
+}
+
+.hamburger{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: white;
+    gap: 5px;
+}
+
+.hamburger div{
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu{
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+    background-color: #0077ff;
+    border-radius: 10px;
+    padding: 10px 0;
+}
+
+.mobile-menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    display: block;
+    padding: 10px;
+}
+
+.mobile-menu a:hover{
+    background-color: #005bb5;
+}
+
+h1{
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: #333;
+}
+
+input[type="text"]{
+    padding: 10px;
+    width: 80%;
+    max-width: 300px;
+    border: 2px solid #0077ff;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+input[type="text"]:focus{
+    border-color: #005bb5;
+}
+
+#greeting{
+    min-height: 30px;
+    margin-top: 10px;
+    color: green;
+    font-size: 1.4rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#moodBox{
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    background: lightblue;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+#moodBox:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform .2s,background-color 0.3s;
+}
+
+button:hover{
+    background-color: #005bb5;
+    transform: scale(1.05);
+}
+
+#SecretMessage{
+    margin-top: 10px;
+    font-style: italic;
+    color: purple;
+    display: none;
+}
+
+footer{
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: gray;
+}
+
+@media (max-width: 768px){
+    .nav-links{
+        display: none;
+    }
+    .hamburger{
+        display: flex;
+    }
+    .mobile-menu{
+        display: flex;
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+
+@keyframes fadeIn{
+    from {opacity: 0;transform: translateY(-10px);}
+    to {opacity: 1;transform: translateY(0);}
+}
+
+h1{
+    font-size: 1.5rem;
+}
+
+#moodBox{
+    width: 120px;
+    height: 120px;
+}
+
+button{
+    width: 80%;
+}
+
+input[type="text"]{
+    width: 90%;
+}

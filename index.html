@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> 
+</head>
+<body>
+    <nav>
+        <div class="logo">Mood Dashboard</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </div>
+        <!-- hamburger icon -->
+        <div class="hamburger" id="hamburger">
+            <div><i class="fa-regular fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#">Home</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+    </div>
+    <!-- dashboard content -->
+    <h1>Personal Mood Dashboard</h1>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <p id="greeting">Hello friend!</p>
+    
+    <div id="moodBox"></div>
+    <button id="growBtn">Grow</button>
+    <button id="shrinkBtn">Shrink</button>
+
+    <br><br>
+    <button id="toggleModeBtn">Toggle Day/Night</button>
+
+    <br><br>
+    <button id="showSecretBtn">Show Secret</button>
+    <p id="SecretMessage">keep going- you're doing well</p>
+    <footer>Made with love by me</footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
